@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Run the site locally with a single command:
+#
+#   docker compose up --build      # build + serve at http://localhost:4000
+#   docker compose up              # serve (rebuilds only if Dockerfile changed)
+#   docker compose down            # stop and remove the container
+#
+# Source is bind-mounted, so edits are picked up live (--watch).
+# -----------------------------------------------------------------------------
+services:
+  jekyll:
+    build: .
+    image: al-folio:latest
+    ports:
+      - "4000:4000"
+    volumes:
+      # Live-reload the site source from the host.
+      - .:/srv/jekyll
+      # Keep the container's installed gems, build output, and cache out of the
+      # host mount. The cache in particular MUST be container-only: a cache file
+      # written by the host Ruby and read back over the bind mount triggers
+      # Errno::EDEADLK inside the container.
+      - bundle:/usr/local/bundle
+      - jekyll_site:/srv/jekyll/_site
+      - jekyll_cache:/srv/jekyll/.jekyll-cache
+    stdin_open: true
+    tty: true
+
+volumes:
+  bundle:
+  jekyll_site:
+  jekyll_cache:

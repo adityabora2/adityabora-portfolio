@@ -1,0 +1,6 @@
+# Maps co-author surnames to canonical names + links, used when rendering
+# the bibliography. Add entries as needed, e.g.:
+#
+# "Arora":
+#   - firstname: ["Khushi"]
+#     url: https://example.com/khushi

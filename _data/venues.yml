@@ -1,0 +1,6 @@
+# Maps a venue abbreviation (bib `abbr` field) to its URL + badge color.
+# Add entries as needed, e.g.:
+#
+# "IEEE":
+#   url: https://ieeexplore.ieee.org/
+#   color: "#00629b"

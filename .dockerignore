@@ -1,0 +1,22 @@
+# Keep the build context small and avoid copying host-only artifacts.
+.git
+.github
+_site
+.jekyll-cache
+.jekyll-metadata
+.sass-cache
+.bundle
+vendor
+.tweet-cache
+node_modules
+
+# Docker files themselves
+docker-compose.yml
+.dockerignore
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Personal source material (do not publish)
+context-jekyll/

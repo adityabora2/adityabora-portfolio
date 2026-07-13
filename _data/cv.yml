@@ -1,0 +1,78 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Aditya Bora
+    - name: Languages
+      value: English, Hindi
+
+- title: Education
+  type: time_table
+  contents:
+    - title: B.E. in Computer Engineering
+      institution: Thapar Institute of Engineering and Technology (TIET), Patiala
+      year: 2022 - Present
+      description:
+        - Current CGPA - 7.57 / 10.0
+    - title: All India Senior School Certificate Examination (CBSE)
+      institution: Tagore International School, New Delhi
+      year: 2021 - 2022
+      description:
+        - 94.4%
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Research & Development Intern
+      institution: Fortinet, Bengaluru
+      year: Mar 2026 - Present
+      description:
+        - Scaling a production RAG pipeline for an LLM-powered code intelligence tool, improving semantic search accuracy and retrieval across large enterprise codebases
+        - Building an agentic, fully-local, privacy-preserving code-intelligence platform (Forti-Code Assist)
+        - Optimized hybrid retrieval and query routing to reduce intent-classification errors
+
+    - title: Research Intern
+      institution: DRDO, Scientific Analysis Group (SAG), New Delhi
+      year: Jun 2025 - Jul 2025
+      description:
+        - Foundational research in deep learning (ANN/CNN) for cryptanalysis under a Senior Scientist 'F'
+        - Implemented the 31-round PRESENT cipher and produced a three-class dataset of 300,000+ samples
+        - Established a performance benchmark for a novel statistical distinguisher
+
+    - title: Backend Developer Intern
+      institution: Newgen Software, New Delhi
+      year: Jun 2024 - Jul 2024
+      description:
+        - Microservices development with Spring Boot as part of the Software Engineer Enablement Program
+        - Built a RESTful Spring Boot PoC with HTTP request handling, data-retrieval endpoints, and a custom validation framework
+
+- title: Technical Skills
+  type: nested_list
+  contents:
+    - title: Languages
+      items:
+        - Python
+        - C++
+        - SQL
+    - title: AI/ML & GenAI
+      items:
+        - PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas
+        - LangChain, RAG Pipelines, Prompt Engineering, NLP
+    - title: Deployment & Cloud
+      items:
+        - FastAPI, REST APIs, Docker, Streamlit, Spring Boot, AWS
+    - title: Databases & Tools
+      items:
+        - MySQL, PySpark, MongoDB, Git, GitHub, Linux, HTML/CSS, Matplotlib
+
+- title: Certificates & Achievements
+  type: list
+  contents:
+    - MITx MicroMasters - Fundamentals of Statistics (18.6501x) and Probability - The Science of Uncertainty and Data (6.431x)
+    - 2nd Place - International Agentic AI Hackathon 2025 (Ulster University, UK) and Cyber AI Hackathon 2025 (University of Derby, UK)
+    - J.P. Morgan Software Engineering Job Simulation (Forage)
+
+- title: Other Interests
+  type: list
+  contents:
+    - <u>Hobbies:</u> Playing guitar (Lead Guitarist, SUR TIET), music
