@@ -15,4 +15,3 @@ An AI-driven snoring noise-reduction system that only suppresses sound when it i
 - Trained on ~250,000 labeled audio segments (33+ hours) using MFCC/STFT feature engineering and GPU-accelerated training, reaching **93.47% accuracy** (F1 = 0.93) to handle highly non-stationary snore patterns.
 - Recognized at the capstone presentation as a notably innovative direction; the work is currently under review as a research paper.
 
-*Co-first-author with Khushi Arora.*
