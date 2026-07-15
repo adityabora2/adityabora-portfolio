@@ -7,7 +7,7 @@ nav: true
 nav_order: 5
 ---
 
-Here are some very terse tips that _might_ help you at any point of your life as a student. An advisory, take everything that I am saying with a grain of salt but you never know when something might shift your perspective:)
+Here are some tips that _might_ help you at any point of your life as a student. An advisory, take everything with a grain of salt but you never know when something _might_ give you brownie points:)
 
 ### Tip 1: Ablations Test Your Story, Not Just Your Model
 
